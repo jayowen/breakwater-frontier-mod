@@ -1,0 +1,16 @@
+{
+ "id":"/",
+ "start_url":"/",
+ "scope":"/",
+ "name":"Breakwater Frontier",
+ "short_name":"Frontier",
+ "description":"Save the rescue fleet in six chapters across Pelagos. Play solo offline, or join a squad online.",
+ "display":"standalone",
+ "orientation":"landscape",
+ "background_color":"#061317",
+ "theme_color":"#061317",
+ "icons":[
+  {"src":"/icon-192.png","sizes":"192x192","type":"image/png"},
+  {"src":"/icon-512.png","sizes":"512x512","type":"image/png"}
+ ]
+}
